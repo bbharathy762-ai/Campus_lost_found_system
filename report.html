@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusFind - Report Item</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <h2>
+        Campus<span>Find</span>
+    </h2>
+
+    <div>
+        <a href="home.html" class="home-link">Home</a>
+
+        <button class="logout" onclick="logout()">
+            Logout
+        </button>
+    </div>
+
+</header>
+
+
+<main class="page">
+
+    <section class="page-title">
+
+        <small>REPORT ITEM</small>
+
+        <h1>Report an Item</h1>
+
+        <p>
+            Tell us about an item you lost or found.
+        </p>
+
+    </section>
+
+
+    <div class="report-card">
+
+        <div class="tabs">
+
+            <button
+                type="button"
+                id="lostTab"
+                class="tab active"
+                onclick="selectType('Lost')">
+
+                🔴 Lost Item
+
+            </button>
+
+
+            <button
+                type="button"
+                id="foundTab"
+                class="tab"
+                onclick="selectType('Found')">
+
+                🟢 Found Item
+
+            </button>
+
+        </div>
+
+
+        <form id="reportForm">
+
+            <label>Your Name</label>
+
+            <input
+                type="text"
+                id="reportName"
+                placeholder="Enter your name"
+                required
+            >
+
+
+            <label>Item Name</label>
+
+            <input
+                type="text"
+                id="reportItem"
+                placeholder="Example: Black Wallet"
+                required
+            >
+
+
+            <label>Category</label>
+
+            <select id="reportCategory" required>
+
+                <option value="">
+                    Select category
+                </option>
+
+                <option value="Electronics">
+                    Electronics
+                </option>
+
+                <option value="Books">
+                    Books
+                </option>
+
+                <option value="Accessories">
+                    Accessories
+                </option>
+
+                <option value="Documents">
+                    Documents
+                </option>
+
+                <option value="Others">
+                    Others
+                </option>
+
+            </select>
+
+
+            <label>Location</label>
+
+            <input
+                type="text"
+                id="reportLocation"
+                placeholder="Example: Library"
+                required
+            >
+
+
+            <label>Description</label>
+
+            <textarea
+                id="reportDescription"
+                placeholder="Describe the item..."
+                required
+            ></textarea>
+
+
+            <button
+                type="submit"
+                class="submit">
+
+                Submit Report
+
+            </button>
+
+        </form>
+
+    </div>
+
+</main>
+
+
+<footer>
+    CampusFind © 2026
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

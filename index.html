@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusFind - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+    <div class="login-box">
+
+        <div class="logo">🎓</div>
+
+        <h1>Campus<span>Find</span></h1>
+
+        <p>Campus Lost & Found</p>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Username"
+        >
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password"
+        >
+
+        <button onclick="goHome()">
+            Login
+        </button>
+
+        <div class="demo">
+            Demo: <b>student</b> / <b>1234</b>
+        </div>
+
+    </div>
+
+    <script>
+        function goHome() {
+            localStorage.setItem("loggedIn", "true");
+            window.location.href = "home.html";
+        }
+    </script>
+
+</body>
+</html>

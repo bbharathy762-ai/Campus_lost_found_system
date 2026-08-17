@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusFind - Lost Items</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <h2>
+        Campus<span>Find</span>
+    </h2>
+
+    <div>
+        <a href="home.html" class="home-link">Home</a>
+
+        <button class="logout" onclick="logout()">
+            Logout
+        </button>
+    </div>
+
+</header>
+
+
+<main class="page">
+
+    <section class="page-title">
+
+        <small>LOST ITEMS</small>
+
+        <h1>Items Reported Lost</h1>
+
+        <p>
+            Search for an item lost on campus.
+        </p>
+
+    </section>
+
+
+    <!-- SEARCH -->
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="lostSearch"
+            placeholder="Search item name..."
+        >
+
+        <button
+            class="search-btn"
+            onclick="showLostItems()">
+
+            Search 🔍
+
+        </button>
+
+    </div>
+
+
+    <!-- RESULTS -->
+
+    <div id="lostContainer" class="item-grid"></div>
+
+</main>
+
+
+<footer>
+    CampusFind © 2026
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
